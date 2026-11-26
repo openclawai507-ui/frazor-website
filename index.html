@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Frazor | Your AI partner and fractional CTO</title>
+  <meta name="description" content="Frazor Enterprise Solutions helps businesses learn AI, build it into daily operations, and lead technology with a fractional CTO. Led by Abhinav Jain, Udaipur.">
+  <meta name="theme-color" content="#070C1F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Frazor | Your AI partner and fractional CTO">
+  <meta property="og:description" content="AI training, AI implementation and fractional CTO services for businesses. Led by Abhinav Jain.">
+  <meta property="og:url" content="https://frazor.in/">
+  <link rel="canonical" href="https://frazor.in/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070C1F'/%3E%3Cpath d='M12 5H28L26.2 10H15.9L14.8 13.2H23.4L21.6 18.2H13.1L10.3 27H5.2Z' fill='%23F5A524'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "#frazor",
+        "name": "Frazor Enterprise Solutions LLP",
+        "alternateName": "Frazor",
+        "slogan": "Engineering and enterprise intelligence",
+        "description": "AI training, AI implementation and fractional CTO services for businesses.",
+        "url": "https://frazor.in/",
+        "email": "abhinav@frazor.in",
+        "telephone": "+91-70143-26179",
+        "address": { "@type": "PostalAddress", "addressLocality": "Udaipur", "addressRegion": "Rajasthan", "addressCountry": "IN" },
+        "areaServed": "Worldwide",
+        "founder": { "@id": "#abhinav" },
+        "knowsAbout": ["AI training", "AI implementation", "Fractional CTO", "Multi-agent systems", "Computer vision", "Workflow automation", "AI governance"]
+      },
+      {
+        "@type": "Person",
+        "@id": "#abhinav",
+        "name": "Abhinav Jain",
+        "jobTitle": "Founder and Managing Director",
+        "worksFor": { "@id": "#frazor" },
+        "email": "abhinav@frazor.in",
+        "telephone": "+91-70143-26179",
+        "url": "https://lucky31044.github.io"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What does a fractional CTO do?", "acceptedAnswer": { "@type": "Answer", "text": "A fractional CTO gives your company senior technology leadership part-time: the technology roadmap, architecture, build-or-buy and vendor decisions, hiring, and AI governance, without the cost of a full-time executive." } },
+          { "@type": "Question", "name": "Do we need a technical team to start with AI?", "acceptedAnswer": { "@type": "Answer", "text": "No. Most Frazor training clients have no developers. For builds, Frazor brings the engineering and hands over a system your team can run." } },
+          { "@type": "Question", "name": "Which AI tools does Frazor use?", "acceptedAnswer": { "@type": "Answer", "text": "Whatever fits the business and budget: Google Gemini, ChatGPT, Claude, open-source models that run on your own machines, n8n and custom code. Frazor is not tied to one vendor." } },
+          { "@type": "Question", "name": "Is our data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Data handling is agreed in writing before any work starts. Where data cannot leave your premises, Frazor deploys models that run entirely on your own hardware." } },
+          { "@type": "Question", "name": "Where does Frazor work?", "acceptedAnswer": { "@type": "Answer", "text": "Frazor is based in Udaipur, Rajasthan, and works with teams across India and abroad, on-site or remotely." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- One orchestrated load moment -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-word"><span>F</span><span>R</span><span>A</span><span>Z</span><span>O</span><span>R</span></div>
+    <div class="loader-count"><span>0</span></div>
+  </div>
+
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Frazor, back to top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M12 5H28L26.2 10H15.9L14.8 13.2H23.4L21.6 18.2H13.1L10.3 27H5.2Z"/></svg>
+      <span>Frazor</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#method">Method</a>
+      <a href="#work">Work</a>
+      <a href="#founder">Founder</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="#contact" data-magnetic>Book a call</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#services">Services</a>
+      <a href="#method">Method</a>
+      <a href="#work">Work</a>
+      <a href="#founder">Founder</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Book a call</a>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO · step 0: lake of lights -->
+    <section class="hero wrap" id="top" data-step="0">
+      <h1 class="display hero-title">
+        <span class="line">Your AI partner.</span>
+        <span class="line">Your fractional CTO.</span>
+      </h1>
+      <p class="lede hero-lede">Frazor helps businesses learn AI, build it into daily operations, and run technology with senior leadership, without hiring a full-time CTO. Led by Abhinav Jain.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact" data-magnetic>Book a discovery call</a>
+        <a class="btn btn-ghost" href="#services" data-magnetic>See what we do</a>
+      </div>
+      <div class="hero-foot">
+        <p>Udaipur, India <time class="clock" id="clock">--:--</time> IST</p>
+        <p class="scroll-cue"><span class="cue-line" aria-hidden="true"></span>Scroll to explore</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="What Frazor does">
+      <div class="marquee-track">
+        <ul class="marquee-list">
+          <li>AI training</li><li>AI implementation</li><li>Fractional CTO</li><li>Multi-agent systems</li><li>Computer vision</li><li>WhatsApp automation</li><li>Document AI</li><li>AI governance</li>
+        </ul>
+        <ul class="marquee-list" aria-hidden="true">
+          <li>AI training</li><li>AI implementation</li><li>Fractional CTO</li><li>Multi-agent systems</li><li>Computer vision</li><li>WhatsApp automation</li><li>Document AI</li><li>AI governance</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- MANIFESTO · step 1: intelligence core -->
+    <section class="section manifesto wrap" id="why" data-step="1">
+      <p class="manifesto-text" data-scrub-words>Most businesses don't need another AI demo. They need someone who knows where AI belongs in the business, trains the people who will use it, builds the system, and stays accountable for the result.</p>
+
+      <div class="ledger">
+        <div class="ledger-row">
+          <p class="ledger-num"><span class="count" data-to="10">10</span>M+</p>
+          <p class="ledger-text">people reached by AI systems Abhinav has designed, including multi-agent AI for global enterprises.</p>
+        </div>
+        <div class="ledger-row">
+          <p class="ledger-num"><span class="count" data-to="200">200</span>+</p>
+          <p class="ledger-text">working apps built by non-coding staff after a 20-day Frazor training program.</p>
+        </div>
+        <div class="ledger-row">
+          <p class="ledger-num"><span class="count" data-to="95">95</span>%</p>
+          <p class="ledger-text">less time to connect a new integration with Frazor Open Connect, our no-code platform.</p>
+        </div>
+        <div class="ledger-row">
+          <p class="ledger-num"><span class="count" data-to="3000">3,000</span>+</p>
+          <p class="ledger-text">developers in the GDG Cloud Udaipur community Abhinav leads.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES · step 2: helix -->
+    <section class="services" id="services" data-step="2" aria-labelledby="services-title">
+      <div class="h-wrap">
+        <div class="h-track">
+
+          <article class="panel panel-intro">
+            <div class="panel-inner">
+              <h2 class="h2" id="services-title" data-reveal>Three ways to work with Frazor</h2>
+              <p class="panel-body">Start with one. Most clients add the others once AI starts paying for itself.</p>
+              <p class="h-hint" aria-hidden="true"><span class="hint-arrow"></span>Keep scrolling</p>
+            </div>
+          </article>
+
+          <article class="panel" data-panel="Training">
+            <div class="panel-inner">
+              <h3 class="panel-title">AI training</h3>
+              <p class="panel-claim">Teach your team to work with AI, on their own work.</p>
+              <p class="panel-body">Hands-on sessions built around your real documents, emails and processes, not generic demos. Teams leave with tools that already work, a shared prompting method, and a 30-day plan to keep using them.</p>
+              <ul class="includes">
+                <li>Leadership and founder sessions</li>
+                <li>Labs for sales, operations, finance and HR</li>
+                <li>Prompt libraries and team playbooks</li>
+                <li>Multi-week programs with build days</li>
+              </ul>
+              <p class="format"><span>Typical format</span>A single-day masterclass up to a 20-day program</p>
+            </div>
+          </article>
+
+          <article class="panel" data-panel="Implementation">
+            <div class="panel-inner">
+              <h3 class="panel-title">AI implementation</h3>
+              <p class="panel-claim">Turn a slow process into a system that runs itself.</p>
+              <p class="panel-body">We find the process that costs you the most hours, then design, build and deploy the AI system that handles it, connected to the software you already use.</p>
+              <ul class="includes">
+                <li>AI agents and assistants</li>
+                <li>Document reading and reporting</li>
+                <li>WhatsApp-first workflows and CRMs</li>
+                <li>Computer vision for plants and stores</li>
+                <li>Integrations with your existing tools</li>
+                <li>On-premise AI when data can't leave</li>
+              </ul>
+              <p class="format"><span>Typical format</span>A working prototype first, then production rollout</p>
+            </div>
+          </article>
+
+          <article class="panel" data-panel="Fractional CTO">
+            <div class="panel-inner">
+              <h3 class="panel-title">Fractional CTO</h3>
+              <p class="panel-claim">Senior technology leadership, a few days a month.</p>
+              <p class="panel-body">For companies that need a CTO's judgment but not a full-time salary. Abhinav works with founders and leadership to set the roadmap, decide what to build or buy, manage vendors and developers, and keep AI use safe.</p>
+              <ul class="includes">
+                <li>Technology and AI roadmap</li>
+                <li>Build, buy and vendor decisions</li>
+                <li>Architecture and code reviews</li>
+                <li>Hiring and mentoring your tech team</li>
+                <li>AI policy, data safety and governance</li>
+                <li>Board-ready technology reporting</li>
+              </ul>
+              <p class="format"><span>Typical format</span>A monthly retainer, on-site or remote</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+      <div class="h-progress" aria-hidden="true">
+        <span class="h-label">Training</span>
+        <span class="h-label">Implementation</span>
+        <span class="h-label">Fractional CTO</span>
+        <span class="h-bar"><span class="h-fill"></span></span>
+      </div>
+    </section>
+
+    <!-- METHOD · step 3: the pipe -->
+    <section class="section method wrap" id="method" data-step="3" aria-labelledby="method-title">
+      <h2 class="h2" id="method-title" data-reveal>AI is a pipe, not a person.</h2>
+      <p class="section-lede">Every system we build follows the same four steps. Information goes in one end. Finished work comes out the other.</p>
+
+      <ol class="pipeline">
+        <li class="step">
+          <span class="node" aria-hidden="true"></span>
+          <span class="step-num">1</span>
+          <h3>Ingest</h3>
+          <p>Collect the inputs: emails, PDFs, WhatsApp messages, photos, spreadsheets, sensor feeds.</p>
+        </li>
+        <li class="step">
+          <span class="node" aria-hidden="true"></span>
+          <span class="step-num">2</span>
+          <h3>Structure</h3>
+          <p>Turn them into clean, consistent data the business can trust.</p>
+        </li>
+        <li class="step">
+          <span class="node" aria-hidden="true"></span>
+          <span class="step-num">3</span>
+          <h3>Decide</h3>
+          <p>Apply your rules and AI judgment: classify, price, flag, approve, route.</p>
+        </li>
+        <li class="step">
+          <span class="node" aria-hidden="true"></span>
+          <span class="step-num">4</span>
+          <h3>Act</h3>
+          <p>Do the work: update the CRM, send the quote, raise the alert, file the report.</p>
+        </li>
+      </ol>
+
+      <div class="credo-head">
+        <h3 class="h3" data-reveal>For people, the method is C.R.E.D.O.</h3>
+        <p class="section-lede">The prompting method every Frazor training teaches. Five parts, so anyone on your team gets usable output the first time.</p>
+      </div>
+      <div class="credo">
+        <button class="credo-item is-active" type="button">
+          <span class="credo-letter" aria-hidden="true">C</span>
+          <span class="credo-body"><span class="credo-word">Context</span><span class="credo-desc">What's the situation, and who is the output for?</span></span>
+        </button>
+        <button class="credo-item" type="button">
+          <span class="credo-letter" aria-hidden="true">R</span>
+          <span class="credo-body"><span class="credo-word">Role</span><span class="credo-desc">Who should the AI act as: an analyst, an editor, a sales lead?</span></span>
+        </button>
+        <button class="credo-item" type="button">
+          <span class="credo-letter" aria-hidden="true">E</span>
+          <span class="credo-body"><span class="credo-word">Explicit instructions</span><span class="credo-desc">Exactly what it should do, step by step.</span></span>
+        </button>
+        <button class="credo-item" type="button">
+          <span class="credo-letter" aria-hidden="true">D</span>
+          <span class="credo-body"><span class="credo-word">Details and constraints</span><span class="credo-desc">Limits, tone, sources, and what to avoid.</span></span>
+        </button>
+        <button class="credo-item" type="button">
+          <span class="credo-letter" aria-hidden="true">O</span>
+          <span class="credo-body"><span class="credo-word">Output</span><span class="credo-desc">What the finished result should look like, down to the format.</span></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- WORK · step 4: systems knot -->
+    <section class="section work wrap" id="work" data-step="4" aria-labelledby="work-title">
+      <h2 class="h2" id="work-title" data-reveal>Selected work</h2>
+      <ul class="work-list">
+        <li class="work-row" tabindex="0" data-metric="Multi-agent" data-caption="Agents and computer vision watching for safety risks across stores in Australia.">
+          <span class="work-name">Woolworths</span>
+          <span class="work-what">Multi-agent AI for store safety, built for enterprise scale</span>
+          <span class="work-where">Australia</span>
+        </li>
+        <li class="work-row" tabindex="0" data-metric="200+ apps" data-caption="Built by non-coding staff across departments within a 20-day program.">
+          <span class="work-name">FBSPL</span>
+          <span class="work-what">Leadership AI training that turned teams into builders</span>
+          <span class="work-where">Udaipur</span>
+        </li>
+        <li class="work-row" tabindex="0" data-metric="Founder OS" data-caption="1:1 board training, an innovation sprint and plant-floor discovery of logistics workflows.">
+          <span class="work-name">GP Petroleums</span>
+          <span class="work-what">One connected view of processes, decisions and execution for the founders</span>
+          <span class="work-where">Mumbai</span>
+        </li>
+        <li class="work-row" tabindex="0" data-metric="95% faster" data-caption="New REST integrations connected without developer-heavy onboarding.">
+          <span class="work-name">Frazor Open Connect</span>
+          <span class="work-what">A no-code platform for connecting business software</span>
+          <span class="work-where">Frazor product</span>
+        </li>
+        <li class="work-row" tabindex="0" data-metric="First in India" data-caption="Customers photographed handwritten grocery lists; the system read them and placed the order.">
+          <span class="work-name">WhatsApp commerce</span>
+          <span class="work-what">End-to-end shopping on WhatsApp, with vision and speech, in 2021</span>
+          <span class="work-where">India</span>
+        </li>
+        <li class="work-row" tabindex="0" data-metric="Governance" data-caption="How institutions can adopt powerful AI with responsible, scalable oversight.">
+          <span class="work-name">Government of India</span>
+          <span class="work-what">Strategic input on AI governance, policy and implementation</span>
+          <span class="work-where">Public sector</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="section founder wrap" id="founder" data-step="5" aria-labelledby="founder-title">
+      <div class="founder-grid">
+        <div class="monogram" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
+            <defs>
+              <path id="ring" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/>
+            </defs>
+            <circle cx="200" cy="200" r="186" class="mono-ring"/>
+            <circle cx="200" cy="200" r="132" class="mono-ring faint"/>
+            <g class="mono-spin">
+              <text class="mono-orbit"><textPath href="#ring">AI partner ✦ Fractional CTO ✦ Udaipur ✦ Google speaker ✦ GDG Cloud lead ✦ </textPath></text>
+            </g>
+            <text x="200" y="232" text-anchor="middle" class="mono-letters">AJ</text>
+          </svg>
+        </div>
+        <div class="founder-copy">
+          <h2 class="h2" id="founder-title" data-reveal>Meet Abhinav Jain</h2>
+          <p class="founder-role">Founder and managing director of Frazor. AI architect, Google speaker and lead of GDG Cloud Udaipur.</p>
+          <p>Abhinav has spent his career turning new technology into systems people actually use, from multi-agent AI for global retailers to WhatsApp tools for neighbourhood shops.</p>
+          <p>He moves between the boardroom, the architecture diagram and the code. That range is the job of a fractional CTO: understand the business problem, design the system, train the people, and see it through to results.</p>
+
+          <div class="founder-lists">
+            <div>
+              <h3 class="list-title">Recognition</h3>
+              <dl class="awards">
+                <div><dt>Google Cloud Next Ideathon</dt><dd>Winner</dd></div>
+                <div><dt>NPCI Ideathon</dt><dd>1st place</dd></div>
+                <div><dt>WhatsApp Hackathon</dt><dd>Winner, $10,000</dd></div>
+                <div><dt>TATA Group Impact Hackathon</dt><dd>Winner</dd></div>
+                <div><dt>Google LinkedIn Award</dt><dd>APAC winner</dd></div>
+                <div><dt>Airtel IQ Hackathon</dt><dd>National recognition</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3 class="list-title">Speaking and advisory</h3>
+              <ul class="plain">
+                <li>Speaker at Google I/O India</li>
+                <li>Build with AI, Delhi and Bangalore</li>
+                <li>Government of India, AI governance</li>
+                <li>SEBI-registered trainers, AI in finance</li>
+                <li>CXO programs for listed companies</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq wrap" id="faq" data-step="6" aria-labelledby="faq-title">
+      <h2 class="h2" id="faq-title" data-reveal>Questions people ask first</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What does a fractional CTO do?</summary>
+          <p>A fractional CTO gives your company senior technology leadership part-time: the technology roadmap, architecture, build-or-buy and vendor decisions, hiring, and AI governance, without the cost of a full-time executive.</p>
+        </details>
+        <details>
+          <summary>Do we need a technical team to start?</summary>
+          <p>No. Most training clients have no developers. For builds, Frazor brings the engineering and hands over a system your team can run.</p>
+        </details>
+        <details>
+          <summary>Which AI tools do you use?</summary>
+          <p>Whatever fits your business and budget: Google Gemini, ChatGPT, Claude, open-source models that run on your own machines, n8n and custom code. We're not tied to one vendor.</p>
+        </details>
+        <details>
+          <summary>Is our data safe?</summary>
+          <p>Data handling is agreed in writing before any work starts. Where data can't leave your premises, we deploy models that run entirely on your own hardware.</p>
+        </details>
+        <details>
+          <summary>Where do you work?</summary>
+          <p>Frazor is based in Udaipur, Rajasthan, and works with teams across India and abroad, on-site or remotely.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-grid">
+        <div>
+          <h2 class="h2" id="contact-title" data-reveal>Tell us what you want AI to do for your business.</h2>
+          <p class="section-lede">Every engagement starts with a 30-minute discovery call. Abhinav reads every enquiry himself.</p>
+          <ul class="direct">
+            <li><span>Email</span><a href="mailto:abhinav@frazor.in">abhinav@frazor.in</a></li>
+            <li><span>Call</span><a href="tel:+917014326179">+91 70143 26179</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/917014326179?text=Hi%20Abhinav%2C%20I%27d%20like%20to%20talk%20about%20AI%20for%20my%20business." target="_blank" rel="noopener">Message on WhatsApp</a></li>
+          </ul>
+        </div>
+        <!-- Enquiries go to this inbox -->
+        <form class="form" id="enquiry" data-email="abhinav@frazor.in" novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <fieldset class="field chips">
+            <legend>What do you need?</legend>
+            <label><input type="checkbox" name="need" value="AI training"><span>AI training</span></label>
+            <label><input type="checkbox" name="need" value="AI implementation"><span>AI implementation</span></label>
+            <label><input type="checkbox" name="need" value="Fractional CTO"><span>Fractional CTO</span></label>
+            <label><input type="checkbox" name="need" value="Not sure yet"><span>Not sure yet</span></label>
+          </fieldset>
+          <div class="field">
+            <label for="f-msg">What's slowing your business down?</label>
+            <textarea id="f-msg" name="message" rows="4"></textarea>
+          </div>
+          <button class="btn btn-primary btn-lg" type="submit" data-magnetic>Send enquiry</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- SIGN-OFF · step 7: the wordmark -->
+    <section class="signoff" id="signoff" data-step="7" aria-labelledby="signoff-title">
+      <h2 class="sr-only" id="signoff-title">Frazor</h2>
+      <p class="signoff-tag">Engineering and enterprise intelligence</p>
+      <footer class="footer wrap">
+        <div>
+          <p class="footer-name">Frazor Enterprise Solutions LLP</p>
+          <p>Udaipur, Rajasthan, India</p>
+        </div>
+        <div>
+          <p><a href="mailto:abhinav@frazor.in">abhinav@frazor.in</a></p>
+          <p><a href="tel:+917014326179">+91 70143 26179</a></p>
+          <p><a href="https://lucky31044.github.io" target="_blank" rel="noopener">Abhinav's portfolio</a></p>
+        </div>
+        <div class="footer-end">
+          <p>© <span id="year">2026</span> Frazor</p>
+          <p><a href="#top">Back to top</a></p>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <div class="work-preview" aria-hidden="true">
+    <p class="wp-metric"></p>
+    <p class="wp-caption"></p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
